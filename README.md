@@ -69,6 +69,7 @@ RAG Application/
 ├── docker-compose.yml
 ├── .dockerignore
 ├── .env                    # MongoDB connection string
+|--.env.template            #use as env file template
 ├── requirements.txt        # Python dependencies
 │
 ├── docker/
